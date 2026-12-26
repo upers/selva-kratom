@@ -1,0 +1,172 @@
+{
+  "brand": "SELVA",
+  "publisher": "Nordic Artificial OÜ",
+  "languages": [
+    "de",
+    "en",
+    "nl"
+  ],
+  "checked_on": "2026-12-26",
+  "contact": "info@nordicartificial.com",
+  "product": {
+    "name": "Green Maeng Da",
+    "botanical_name": "Mitragyna speciosa",
+    "form": {
+      "de": "Kratom-Pulver",
+      "en": "Kratom powder",
+      "nl": "Kratompoeder"
+    },
+    "pouch_g": 50,
+    "sources": {
+      "de": "https://selva.nordicartificial.com/de",
+      "en": "https://selva.nordicartificial.com/en",
+      "nl": "https://selva.nordicartificial.com/nl"
+    }
+  },
+  "delivery": {
+    "destinations": [
+      "DE",
+      "NL"
+    ],
+    "currency": "EUR",
+    "quantity_bundles": 1,
+    "scope": {
+      "de": "Ein Set pro Bestellung, Stand 26.12.2026. Das Bestellformular zeigt den aktuellen Preis.",
+      "en": "One bundle per order as checked on 26 December 2026. The order form shows current prices.",
+      "nl": "Eén bundel per bestelling, gecontroleerd op 26 december 2026. Het bestelformulier toont de actuele prijzen."
+    },
+    "examples": [
+      {
+        "pouches": 1,
+        "net_g": 50,
+        "product_cents": 1050,
+        "shipping_cents": {
+          "DE": 1215,
+          "NL": 445
+        },
+        "total_cents": {
+          "DE": 2265,
+          "NL": 1495
+        }
+      },
+      {
+        "pouches": 2,
+        "net_g": 100,
+        "product_cents": 1850,
+        "shipping_cents": {
+          "DE": 1215,
+          "NL": 445
+        },
+        "total_cents": {
+          "DE": 3065,
+          "NL": 2295
+        }
+      },
+      {
+        "pouches": 10,
+        "net_g": 500,
+        "product_cents": 6500,
+        "shipping_cents": {
+          "DE": 1215,
+          "NL": 655
+        },
+        "total_cents": {
+          "DE": 7715,
+          "NL": 7155
+        }
+      }
+    ],
+    "sources": {
+      "de": "https://selva.nordicartificial.com/de#levering",
+      "en": "https://selva.nordicartificial.com/en#levering",
+      "nl": "https://selva.nordicartificial.com/nl#levering"
+    }
+  },
+  "laboratory_sample": {
+    "laboratory": "SUCOFINDO",
+    "report_number": "E38329/BNBPAT",
+    "issued_on": "2026-08-26",
+    "analysis_start": "2026-08-18",
+    "analysis_end": "2026-08-24",
+    "sample_id": "PPBE 15.26.00095-K",
+    "sample_description": {
+      "de": "Grünes Pulver aus Mitragyna speciosa",
+      "en": "Green Mitragyna speciosa powder",
+      "nl": "Groen poeder van Mitragyna speciosa"
+    },
+    "scope": {
+      "de": "Nur die untersuchte Probe. Keine SELVA-Chargennummer im Bericht.",
+      "en": "Tested sample only. The report lists no SELVA lot number.",
+      "nl": "Alleen het onderzochte monster. Het rapport vermeldt geen SELVA-partijnummer."
+    },
+    "selva_lot_in_report": null,
+    "not_reported": {
+      "de": [
+        "Schimmelpilze",
+        "Hefen",
+        "Mykotoxine"
+      ],
+      "en": [
+        "mould",
+        "yeast",
+        "mycotoxins"
+      ],
+      "nl": [
+        "schimmels",
+        "gisten",
+        "mycotoxinen"
+      ]
+    },
+    "results": {
+      "moisture": {
+        "value": 4.27,
+        "unit": "%"
+      },
+      "sieve": {
+        "cutoff_um": 600,
+        "operator": "<=",
+        "passed": true
+      },
+      "mitragynine": {
+        "value": 1.78,
+        "unit": "%",
+        "method": "HPLC"
+      },
+      "Pb": {
+        "operator": "<",
+        "limit": 0.03,
+        "unit": "mg/kg"
+      },
+      "Cd": {
+        "operator": "<",
+        "limit": 0.01,
+        "unit": "mg/kg"
+      },
+      "As": {
+        "operator": "<",
+        "limit": 0.0046,
+        "unit": "mg/kg"
+      },
+      "Hg": {
+        "operator": "<",
+        "limit": 0.0004,
+        "unit": "mg/kg"
+      },
+      "Escherichia coli": {
+        "operator": "<",
+        "limit": 10,
+        "unit": "AM/g",
+        "notation": "MPN"
+      },
+      "Salmonella": {
+        "detected": false,
+        "test_portion_g": 25
+      }
+    },
+    "sources": {
+      "de": "https://selva.nordicartificial.com/de#lab-report",
+      "en": "https://selva.nordicartificial.com/en#lab-report",
+      "nl": "https://selva.nordicartificial.com/nl#lab-report"
+    }
+  }
+}

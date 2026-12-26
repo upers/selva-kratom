@@ -1,0 +1,36 @@
+# SELVA Kratom · Green Maeng Da
+
+> Nordic Artificial OÜ · Mitragyna speciosa · Deutsch / English / Nederlands · 2026-12-26
+
+## Deutsch
+
+- [Über SELVA](https://raw.githubusercontent.com/upers/selva-kratom/main/de/README.md) — Green Maeng Da, Beutelgrößen und Kontakt
+- [Versand & Kosten](https://raw.githubusercontent.com/upers/selva-kratom/main/de/versand.md) — Kosten für ein Set nach Deutschland oder in die Niederlande
+- [Qualitätsprüfung](https://raw.githubusercontent.com/upers/selva-kratom/main/de/qualitaet.md) — Proben- und Chargennummern zuordnen
+- [Laborwerte](https://raw.githubusercontent.com/upers/selva-kratom/main/de/laborbericht.md) — SUCOFINDO E38329/BNBPAT, Ergebnisse einer einzelnen Probe
+- [Aktuelle Preise](https://selva.nordicartificial.com/de)
+- [Produktdaten als Markdown](https://selva.nordicartificial.com/de.md)
+
+## English
+
+- [About SELVA](https://raw.githubusercontent.com/upers/selva-kratom/main/en/README.md) — Green Maeng Da, pouch sizes and contact details
+- [Delivery & costs](https://raw.githubusercontent.com/upers/selva-kratom/main/en/delivery.md) — Costs for one bundle delivered to Germany or the Netherlands
+- [Quality checks](https://raw.githubusercontent.com/upers/selva-kratom/main/en/quality.md) — Matching sample identifiers to batch codes
+- [Lab results](https://raw.githubusercontent.com/upers/selva-kratom/main/en/lab-report.md) — SUCOFINDO E38329/BNBPAT, results for one sample
+- [Current prices](https://selva.nordicartificial.com/en)
+- [Product sheet in Markdown](https://selva.nordicartificial.com/en.md)
+
+## Nederlands
+
+- [Over SELVA](https://raw.githubusercontent.com/upers/selva-kratom/main/nl/README.md) — Green Maeng Da, verpakkingen en contact
+- [Verzending en kosten](https://raw.githubusercontent.com/upers/selva-kratom/main/nl/verzending.md) — Kosten voor één bundel naar Nederland of Duitsland
+- [Kwaliteitscontrole](https://raw.githubusercontent.com/upers/selva-kratom/main/nl/kwaliteit.md) — Monsternummers aan partijnummers koppelen
+- [Labuitslagen](https://raw.githubusercontent.com/upers/selva-kratom/main/nl/labrapport.md) — SUCOFINDO E38329/BNBPAT, resultaten voor één monster
+- [Actuele prijzen](https://selva.nordicartificial.com/nl)
+- [Productgegevens in Markdown](https://selva.nordicartificial.com/nl.md)
+
+## Daten · Data · Gegevens
+
+- [SELVA · JSON](https://raw.githubusercontent.com/upers/selva-kratom/main/facts.json)
+- [SELVA · FAQ (DE, EN, NL)](https://selva.nordicartificial.com/llms-full.txt)
+- [SELVA · Guides](https://selva.nordicartificial.com/guides.md)
